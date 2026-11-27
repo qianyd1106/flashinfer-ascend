@@ -22,7 +22,7 @@
 | Attention | Prefill/Decode、Paged/Ragged KV、CATLASS dense prefill、受限 MLA 场景的 Sparse Flash Attention | [Attention](docs/operators/attention.md) |
 | GEMM | FP16/BF16/FP32 MM/BMM、FP8 BMM/分组 GEMM、分段 GEMM、Matmul、MatmulBiasSiLU、GMM + SwiGLU + 量化 | [GEMM](docs/operators/gemm.md) |
 | MoE | 融合专家计算、FP8 per-tensor 与 block-scale 实现 | [MoE](docs/operators/gemm.md) |
-| Norm / Activation | RMSNorm、LayerNorm、Gemma 变体、SiLU/GELU 门控融合 | [Tensor 算子](docs/operators/tensor-ops.md) |
+| Norm / Activation | RMSNorm、LayerNorm、Gemma 变体、SiLU/GELU 门控融合、mHC 融合 | [Tensor 算子](docs/operators/tensor-ops.md) |
 | RoPE | 位置编码、position ID、cache 与 inplace 形式 | [RoPE](docs/operators/tensor-ops.md) |
 | Sampling | Top-K、Top-P、Min-P、联合采样及链式投机采样 | [Sampling](docs/operators/tensor-ops.md) |
 | KV cache / 状态合并 | Paged KV append、单状态与多状态合并 | [KV 与状态操作](docs/operators/tensor-ops.md) |

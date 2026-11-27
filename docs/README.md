@@ -12,7 +12,7 @@
 | 查找 op × backend × dtype/SoC 的实际登记 | [后端支持矩阵](backends/overview.md) |
 | 使用 Attention、CATLASS FA 与 arch22 SFA | [Attention 接口](operators/attention.md) |
 | 使用 Matmul、分段 GEMM、量化融合与 MoE | [GEMM 与 MoE](operators/gemm.md) |
-| 使用 Norm、Activation、RoPE、Sampling、KV 与状态合并 | [其他 Tensor 算子](operators/tensor-ops.md) |
+| 使用 Norm、Activation、mHC 融合、RoPE、Sampling、KV 与状态合并 | [其他 Tensor 算子](operators/tensor-ops.md) |
 | 新增算子或给同一 op 增加后端 | [算子接入](development/adding-an-operator.md) |
 | 理解 recipe/spec、AOT/JIT、原生桥与 wheel | [编译与交付](ascendc_aot.md) |
 | 查环境变量、CLI 和配置作用域 | [配置参考](development/configuration.md) |
